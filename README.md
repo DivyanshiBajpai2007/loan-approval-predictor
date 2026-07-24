@@ -2,7 +2,7 @@
 
 A machine learning pipeline that predicts whether a bank loan application will be **Approved** or **Rejected**, based on applicant financial and demographic details. Built end-to-end: data cleaning, EDA, feature engineering, model training, hyperparameter tuning, evaluation, and a deployed Streamlit app.
 
-**Live Demo:** _add your Streamlit Community Cloud link here after deploying_
+**Live Demo:** https://loan-approval-divyanshi.streamlit.app/
 
 ---
 

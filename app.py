@@ -53,7 +53,7 @@ def load_artifacts():
 def load_clean_data():
     df = pd.read_csv(os.path.join(BASE_DIR, "loan_approval_dataset.csv"))
     df.columns = df.columns.str.strip()
-    text_cols = df.select_dtypes(include="object").columns
+    text_cols = df.select_dtypes(include="str").columns
     for col in text_cols:
         df[col] = df[col].str.strip()
     df = df.drop_duplicates().reset_index(drop=True)
