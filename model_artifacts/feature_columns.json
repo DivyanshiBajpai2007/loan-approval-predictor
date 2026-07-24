@@ -1,0 +1,17 @@
+[
+  "no_of_dependents",
+  "education",
+  "self_employed",
+  "income_annum",
+  "loan_amount",
+  "loan_term",
+  "cibil_score",
+  "residential_assets_value",
+  "commercial_assets_value",
+  "luxury_assets_value",
+  "bank_asset_value",
+  "Total_Assets",
+  "Loan_to_Income_Ratio",
+  "Asset_to_Loan_Ratio",
+  "High_Dependents"
+]
